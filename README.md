@@ -1,9 +1,6 @@
 # AI-Project
-Here is a **short, simple, Indian-style summary** of **AI with DevOps (AIOps)** in easy English.
 
----
-
-## AI with DevOps (AIOps) – Short Notes
+## AI with DevOps (AIOps)
 
 ### What is AIOps?
 
@@ -74,7 +71,7 @@ With AI:
 
 ---
 
-Benefits
+### Benefits
 
 * Faster issue detection
 * Less downtime
