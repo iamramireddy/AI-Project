@@ -1,4 +1,4 @@
-# AI-Project
+# AIOps CPU Monitoring Demo
 
 ## AI with DevOps (AIOps)
 
@@ -78,4 +78,20 @@ With AI:
 * Less human errors
 * Cost saving
 * Better customer experience
+
+
+### Project Steps
+# AIOps CPU Monitoring Demo
+
+This project shows how AI can detect abnormal CPU usage using Machine Learning.
+
+## Steps
+1. Install requirements  
+   pip install -r requirements.txt
+
+2. Train model  
+   python train.py
+
+3. Monitor  
+   python monitor.py
 
