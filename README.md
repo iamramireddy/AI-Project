@@ -97,6 +97,8 @@ This project shows how AI can detect abnormal CPU usage using Machine Learning.
 
 ### How to run
 pip install -r requirements.txt
+
 python train.py
+
 python monitor.py
 
